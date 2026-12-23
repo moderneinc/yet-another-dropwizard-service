@@ -63,8 +63,8 @@ public class WizardRegistryManaged implements Managed {
     }
 
     private void insertWizard(String firstName, String lastName, LocalDate dob,
-                               House house, String patronus, String wandWood,
-                               WandCore wandCore, Double wandLength) {
+                              House house, String patronus, String wandWood,
+                              WandCore wandCore, Double wandLength) {
         Wizard wizard = new Wizard();
         wizard.setFirstName(firstName);
         wizard.setLastName(lastName);
