@@ -16,7 +16,7 @@ public class LoggingConfigurationFactoryFactory<T> implements ConfigurationFacto
 
     @Override
     public ConfigurationFactory<T> create(Class<T> klass, Validator validator,
-                                           ObjectMapper objectMapper, String propertyPrefix) {
+                                          ObjectMapper objectMapper, String propertyPrefix) {
         log.info("Ministry Configuration: parsing configuration for {}", klass.getSimpleName());
         return delegate.create(klass, validator, objectMapper, propertyPrefix);
     }
