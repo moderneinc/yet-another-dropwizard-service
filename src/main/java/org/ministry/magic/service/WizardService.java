@@ -159,10 +159,10 @@ public class WizardService {
 
     public String buildWizardSummaryHtml(Wizard wizard) {
         return "<div class=\"wizard-card\">\n" +
-               "  <h2>" + wizard.getFirstName() + " " + wizard.getLastName() + "</h2>\n" +
-               "  <p>House: <strong>" + wizard.getHouse() + "</strong></p>\n" +
-               "  <p>Status: <span class=\"status\">" + wizard.getStatus() + "</span></p>\n" +
-               "  <p>Patronus: " + wizard.getPatronus() + "</p>\n" +
-               "</div>";
+                "  <h2>" + wizard.getFirstName() + " " + wizard.getLastName() + "</h2>\n" +
+                "  <p>House: <strong>" + wizard.getHouse() + "</strong></p>\n" +
+                "  <p>Status: <span class=\"status\">" + wizard.getStatus() + "</span></p>\n" +
+                "  <p>Patronus: " + wizard.getPatronus() + "</p>\n" +
+                "</div>";
     }
 }
